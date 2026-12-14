@@ -1,0 +1,16 @@
+lead_id,first_name,last_name,email,company,company_size,lifecycle_stage,priority,score,reason
+L0048,Zara,Garcia,zara.garcia@summit-labs-31.example.com,Summit Labs 31,650,SQL,P1,68,Lead score 68 meets the SQL threshold of 60
+L0063,Olivia,Roy,olivia.roy@bright-foods-72.example.com,Bright Foods 72,650,Opportunity,P1,84,Active opportunity in Qualification
+L0078,Isha,Das,isha.das@zen-works-71.example.com,Zen Works 71,1200,SQL,P1,72,Lead score 72 meets the SQL threshold of 60
+L0079,Dev,Singh,dev.singh@zen-foods-22.example.com,Zen Foods 22,3000,SQL,P1,67,Lead score 67 meets the SQL threshold of 60
+L0094,Zara,Sharma,zara.sharma@nova-logistics-61.example.com,Nova Logistics 61,1200,SQL,P1,84,Lead score 84 meets the SQL threshold of 60
+L0109,Maya,Iyer,maya.iyer@nova-works-94.example.com,Nova Works 94,1200,SQL,P1,64,Lead score 64 meets the SQL threshold of 60
+L0153,Omar,Walker,omar.walker@bright-works-89.example.com,Bright Works 89,3000,SQL,P1,74,Lead score 74 meets the SQL threshold of 60
+L0178,Dev,Iyer,dev.iyer@cedar-finance-12.example.com,Cedar Finance 12,3000,SQL,P1,83,Lead score 83 meets the SQL threshold of 60
+L0180,Dev,Singh,dev.singh@blue-logistics-73.example.com,Blue Logistics 73,650,SQL,P1,81,Lead score 81 meets the SQL threshold of 60
+L0186,Omar,Lee,omar.lee@zen-logistics-66.example.com,Zen Logistics 66,650,SQL,P1,64,Lead score 64 meets the SQL threshold of 60
+L0195,Liam,Sharma,liam.sharma@orbit-systems-21.example.com,Orbit Systems 21,650,SQL,P1,71,Lead score 71 meets the SQL threshold of 60
+L0211,Dev,Roy,dev.roy@nova-foods-46.example.com,Nova Foods 46,650,SQL,P1,61,Lead score 61 meets the SQL threshold of 60
+L0217,Aarav,Mehta,aarav.mehta@nova-works-63.example.com,Nova Works 63,1200,Opportunity,P1,82,Active opportunity in Qualification
+L0223,Hana,Das,hana.das@summit-finance-75.example.com,Summit Finance 75,650,Opportunity,P1,74,Active opportunity in Proposal
+L0226,Isha,Kapoor,isha.kapoor@nova-mobility-85.example.com,Nova Mobility 85,3000,Opportunity,P1,63,Active opportunity in Negotiation

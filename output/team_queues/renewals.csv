@@ -1,0 +1,10 @@
+lead_id,first_name,last_name,email,company,company_size,lifecycle_stage,priority,score,reason
+L0019,Lucas,Khan,lucas.khan@north-logistics-22.example.com,North Logistics 22,150,Renewal,P1,10,Customer contract ends within 90 days
+L0021,Aarav,Silva,aarav.silva@orbit-foods-7.example.com,Orbit Foods 7,80,Renewal,P1,16,Customer contract ends within 90 days
+L0031,Chloe,Kapoor,chloe.kapoor@zen-health-58.example.com,Zen Health 58,1200,Renewal,P1,43,Customer contract ends within 90 days
+L0066,Zara,Smith,zara.smith@bright-logistics-28.example.com,Bright Logistics 28,1200,Renewal,P1,22,Customer contract ends within 90 days
+L0093,Kabir,Patel,kabir.patel@bright-mobility-56.example.com,Bright Mobility 56,400,Renewal,P1,50,Customer contract ends within 90 days
+L0121,Omar,Singh,omar.singh@nova-retail-97.example.com,Nova Retail 97,3000,Renewal,P1,14,Customer contract ends within 90 days
+L0138,Hana,Sharma,hana.sharma@pioneer-logistics-62.example.com,Pioneer Logistics 62,250,Renewal,P1,30,Customer contract ends within 90 days
+L0174,Omar,Rossi,omar.rossi@bright-systems-74.example.com,Bright Systems 74,80,Renewal,P1,27,Customer contract ends within 90 days
+L0212,Lucas,Silva,lucas.silva@apex-studio-70.example.com,Apex Studio 70,12,Renewal,P1,33,Customer contract ends within 90 days

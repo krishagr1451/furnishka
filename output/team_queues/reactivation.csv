@@ -1,0 +1,57 @@
+lead_id,first_name,last_name,email,company,company_size,lifecycle_stage,priority,score,reason
+L0002,Priya,Fox,priya.fox@summit-finance-27.example.com,Summit Finance 27,150,Dormant,P3,0,No recent activity within 90 days
+L0004,Omar,Costa,omar.costa@summit-systems-21.example.com,Summit Systems 21,25,Dormant,P3,0,No recent activity within 90 days
+L0007,Nina,Fox,nina.fox@north-works-54.example.com,North Works 54,3000,Dormant,P3,4,No recent activity within 90 days
+L0011,Liam,Costa,liam.costa@bright-works-24.example.com,Bright Works 24,12,Dormant,P3,0,No recent activity within 90 days
+L0014,Kabir,Khan,kabir.khan@cedar-labs-94.example.com,Cedar Labs 94,1200,Dormant,P3,0,No recent activity within 90 days
+L0024,Priya,Sharma,priya.sharma@blue-finance-8.example.com,Blue Finance 8,150,Dormant,P3,0,No recent activity within 90 days
+L0025,Zara,Walker,zara.walker@zen-labs-30.example.com,Zen Labs 30,650,Reactivation,P3,2,Lead is lost or disqualified
+L0028,Kabir,Singh,kabir.singh@nova-mobility-49.example.com,Nova Mobility 49,,Dormant,P3,0,No recent activity within 90 days
+L0034,Sofia,Iyer,sofia.iyer@zen-works-68.example.com,Zen Works 68,,Reactivation,P3,30,Lead is lost or disqualified
+L0042,Chloe,Mehta,chloe.mehta@north-mobility-95.example.com,North Mobility 95,250,Dormant,P3,0,No recent activity within 90 days
+L0043,Maya,Iyer,maya.iyer@summit-logistics-26.example.com,Summit Logistics 26,12,Dormant,P3,0,No recent activity within 90 days
+L0054,Emma,Kapoor,emma.kapoor@zen-works-95.example.com,Zen Works 95,12,Dormant,P3,4,No recent activity within 90 days
+L0061,Emma,Singh,emma.singh@cedar-works-49.example.com,Cedar Works 49,400,Reactivation,P3,3,Lead is lost or disqualified
+L0067,Maya,Smith,maya.smith@cedar-foods-49.example.com,Cedar Foods 49,1200,Dormant,P3,0,No recent activity within 90 days
+L0072,Hana,Fox,hana.fox@summit-works-14.example.com,Summit Works 14,40,Reactivation,P3,11,Lead is lost or disqualified
+L0077,Omar,Das,omar.das@zen-logistics-46.example.com,Zen Logistics 46,12,Dormant,P3,4,No recent activity within 90 days
+L0086,Lucas,Garcia,lucas.garcia@blue-finance-55.example.com,Blue Finance 55,150,Dormant,P3,0,No recent activity within 90 days
+L0087,Sofia,Roy,sofia.roy@north-retail-95.example.com,North Retail 95,,Reactivation,P3,10,Lead is lost or disqualified
+L0097,Liam,Müller,liam.muller@orbit-logistics-34.example.com,Orbit Logistics 34,80,Reactivation,P3,5,Lead is lost or disqualified
+L0099,Priya,Mehta,priya.mehta@north-logistics-51.example.com,North Logistics 51,3000,Reactivation,P3,10,Lead is lost or disqualified
+L0101,Arjun,Roy,arjun.roy@pioneer-mobility-87.example.com,Pioneer Mobility 87,3000,Dormant,P3,0,No recent activity within 90 days
+L0110,Maya,Garcia,maya.garcia@blue-logistics-89.example.com,Blue Logistics 89,25,Reactivation,P3,30,Lead is lost or disqualified
+L0115,Sofia,Walker,sofia.walker@blue-health-52.example.com,Blue Health 52,400,Dormant,P3,3,No recent activity within 90 days
+L0127,Arjun,Khan,arjun.khan@orbit-labs-23.example.com,Orbit Labs 23,3000,Dormant,P3,0,No recent activity within 90 days
+L0128,Ethan,Kapoor,ethan.kapoor@apex-foods-61.example.com,Apex Foods 61,650,Dormant,P3,1,No recent activity within 90 days
+L0134,Hana,Patel,hana.patel@bright-works-57.example.com,Bright Works 57,12,Reactivation,P3,34,Lead is lost or disqualified
+L0137,Isha,Brown,isha.brown@orbit-retail-31.example.com,Orbit Retail 31,80,Dormant,P3,0,No recent activity within 90 days
+L0146,Kabir,Mehta,kabir.mehta@blue-retail-59.example.com,Blue Retail 59,25,Dormant,P3,0,No recent activity within 90 days
+L0149,Ethan,Kapoor,ethan.kapoor@orbit-studio-20.example.com,Orbit Studio 20,3000,Dormant,P3,0,No recent activity within 90 days
+L0151,Dev,Nguyen,dev.nguyen@pioneer-studio-54.example.com,Pioneer Studio 54,25,Reactivation,P3,31,Lead is lost or disqualified
+L0155,Lucas,Costa,lucas.costa@apex-mobility-12.example.com,Apex Mobility 12,25,Dormant,P3,0,No recent activity within 90 days
+L0159,Hana,Mehta,hana.mehta@cedar-retail-74.example.com,Cedar Retail 74,40,Dormant,P3,0,No recent activity within 90 days
+L0164,Olivia,Khan,olivia.khan@cedar-foods-42.example.com,Cedar Foods 42,650,Dormant,P3,3,No recent activity within 90 days
+L0167,Hana,Roy,hana.roy@pioneer-labs-59.example.com,Pioneer Labs 59,3000,Dormant,P3,0,No recent activity within 90 days
+L0171,Maya,Kapoor,maya.kapoor@nova-mobility-93.example.com,Nova Mobility 93,250,Dormant,P3,1,No recent activity within 90 days
+L0183,Emma,Fox,emma.fox@nova-finance-35.example.com,Nova Finance 35,150,Reactivation,P3,31,Lead is lost or disqualified
+L0188,Liam,Brown,liam.brown@cedar-finance-95.example.com,Cedar Finance 95,400,Dormant,P3,0,No recent activity within 90 days
+L0193,Isha,Roy,isha.roy@pioneer-retail-12.example.com,Pioneer Retail 12,400,Dormant,P3,0,No recent activity within 90 days
+L0194,Zara,Roy,zara.roy@bright-mobility-1.example.com,Bright Mobility 1,400,Dormant,P3,2,No recent activity within 90 days
+L0198,Dev,Kapoor,dev.kapoor@pioneer-works-59.example.com,Pioneer Works 59,150,Dormant,P3,0,No recent activity within 90 days
+L0199,Isha,Fox,isha.fox@bright-studio-37.example.com,Bright Studio 37,40,Reactivation,P3,30,Lead is lost or disqualified
+L0201,Liam,Kapoor,liam.kapoor@cedar-retail-63.example.com,Cedar Retail 63,250,Reactivation,P3,30,Lead is lost or disqualified
+L0202,Emma,Costa,emma.costa@bright-mobility-77.example.com,Bright Mobility 77,25,Dormant,P3,1,No recent activity within 90 days
+L0206,Sofia,Costa,sofia.costa@orbit-health-15.example.com,Orbit Health 15,40,Dormant,P3,0,No recent activity within 90 days
+L0208,Chloe,Sharma,chloe.sharma@north-labs-96.example.com,North Labs 96,150,Dormant,P3,0,No recent activity within 90 days
+L0210,Emma,Brown,emma.brown@north-works-87.example.com,North Works 87,250,Reactivation,P3,31,Lead is lost or disqualified
+L0215,Dev,Garcia,dev.garcia@zen-finance-35.example.com,Zen Finance 35,25,Reactivation,P3,20,Lead is lost or disqualified
+L0216,Nina,Brown,nina.brown@orbit-systems-82.example.com,Orbit Systems 82,1200,Reactivation,P3,21,Lead is lost or disqualified
+L0221,Noah,Rossi,noah.rossi@bright-mobility-42.example.com,Bright Mobility 42,150,Reactivation,P3,1,Lead is lost or disqualified
+L0225,Emma,Garcia,emma.garcia@orbit-logistics-57.example.com,Orbit Logistics 57,250,Dormant,P3,0,No recent activity within 90 days
+L0230,Kabir,Das,kabir.das@zen-systems-44.example.com,Zen Systems 44,40,Reactivation,P3,10,Lead is lost or disqualified
+L0231,Hana,Walker,hana.walker@nova-mobility-79.example.com,Nova Mobility 79,250,Dormant,P3,0,No recent activity within 90 days
+L0235,Olivia,Rossi,olivia.rossi@bright-studio-78.example.com,Bright Studio 78,25,Dormant,P3,0,No recent activity within 90 days
+L0236,Sofia,Brown,sofia.brown@apex-labs-94.example.com,Apex Labs 94,150,Dormant,P3,0,No recent activity within 90 days
+L0237,Emma,Sharma,emma.sharma@summit-works-44.example.com,Summit Works 44,150,Dormant,P3,3,No recent activity within 90 days
+L0238,Emma,Das,emma.das@pioneer-finance-4.example.com,Pioneer Finance 4,650,Dormant,P3,0,No recent activity within 90 days
